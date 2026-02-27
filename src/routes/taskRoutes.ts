@@ -8,9 +8,10 @@ import {
   updateSingleTask,
   updateTaskStatus,
 } from "../controllers/taskController";
-
+import { authMiddleware } from "../middlewares/authMiddleware";
 const taskRouter = Router();
 
+taskRouter.use(authMiddleware); // 
 // GET all tasks
 taskRouter.get("/", listTasks);
 
