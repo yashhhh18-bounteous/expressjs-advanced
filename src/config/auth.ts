@@ -1,0 +1,1 @@
+export const REFRESH_TOKEN_TTL_DAYS = 7; // 7 days (adjust later)
